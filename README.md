@@ -20,7 +20,7 @@
 
 ### YOUR_NAME
 
-<sub>Independent developer · making small things with care</sub>
+<sub>个人探索者 · 发现有趣的事</sub>
 
 <br /><br />
 
