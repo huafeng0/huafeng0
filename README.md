@@ -24,7 +24,7 @@
 
 <br /><br />
 
-<a href="https://github.com/huafeng0">GitHub</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:YOUR_EMAIL">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/huafeng0">Portfolio</a>
+<a href="https://github.com/huafeng0">GitHub</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="huafeng0@qq.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/huafeng0">Portfolio</a>
 
 </div>
 
